@@ -1,0 +1,16 @@
+/*BC13 ASCII码
+* BoBo教KiKi字符常量或字符变量表示的字符在内存中以ASCII码形式存储。
+* BoBo出了一个问题给KiKi，转换以下ASCII码为对应字符并输出他们。
+* 73, 32, 99, 97, 110, 32, 100, 111, 32, 105, 116 , 33
+*/
+
+#include <iostream>
+#include <string>
+
+int main()
+{
+	std::string str = { 73, 32, 99, 97, 110, 32, 100, 111, 32, 105, 116 , 33 };
+	std::cout << str;
+
+	return 0;
+}

@@ -1,0 +1,5 @@
+如果你不希望别人得到你的源码，建议将你程序的入口函数写在一个单独的文件里，并采用加密方式打包exe。这样的话，就算别人尝试反编译也只能得到你的入口函数。
+conda install pyinstaller
+conda install pycrypto
+
+pyinstaller -F -w --key 123456 xxx.py
